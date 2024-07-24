@@ -1,6 +1,4 @@
 
-# FastSecureDrive Wiki
-
 Welcome to the **FastSecureDrive Wiki**! This wiki provides detailed instructions on how to download, install, and configure **FastSecureDrive**. Additionally, it includes guides on how to obtain SSH data for various VPS and dedicated server providers.
 
 ## How to Download
