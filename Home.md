@@ -12,7 +12,7 @@ Welcome to the **FastSecureDrive Wiki**! This wiki provides detailed instruction
    - On the homepage, find the "Download" button or link. This is usually prominently displayed.
 
 3. **Download the Installer**
-   - Click on the "Download" button to download the FastSecureDrive installer suitable for your operating system (Windows, macOS, Linux).
+   - Click on the "Download" button to download the FastSecureDrive installer suitable for your operating system.
 
 ## How to Install
 
