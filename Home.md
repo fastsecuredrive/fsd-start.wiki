@@ -30,3 +30,5 @@ Welcome to the **FastSecureDrive Wiki**! This wiki provides detailed instruction
 [How to Get SSH Data](https://github.com/fastsecuredrive/fsd-issues/wiki/How-to-Get-SSH-Data)
 
 [Performance improvements](https://github.com/fastsecuredrive/fsd-issues/wiki/Performance-improvements)
+
+[Troubleshooting](https://github.com/fastsecuredrive/fsd-issues/wiki/Troubleshooting)
