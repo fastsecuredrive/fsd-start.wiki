@@ -151,10 +151,3 @@ Ensure the `.ssh` directory and its contents in the user's home directory have c
 chmod 700 ~/.ssh
 chmod 600 ~/.ssh/authorized_keys
 ```
-
-
-
-
-
-### The Host cannot be reached (OS Error 11001)
-comming soon
