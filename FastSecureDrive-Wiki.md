@@ -24,3 +24,9 @@ Welcome to the **FastSecureDrive Wiki**! This wiki provides detailed instruction
 3. **Complete Installation**
    - Once the installation is complete, you should see a confirmation message.
    - You can now launch the FastSecureDrive application from your start menu or applications folder.
+
+## Related topics
+
+[How to Get SSH Data](https://github.com/fastsecuredrive/fsd-issues/wiki/How-to-Get-SSH-Data)
+
+[Performance improvements](https://github.com/fastsecuredrive/fsd-issues/wiki/Performance-improvements)
