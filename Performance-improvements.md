@@ -45,7 +45,7 @@ Here are the steps you can follow:
 
 		# Increase size of file handles and inode cache
 		fs.file-max = 2097152
-		fs.inotify.max_user_watches=524288
+		fs.inotify.max_user_watches = 1048576‬
 
 		# Do less swapping
 		vm.swappiness = 10
